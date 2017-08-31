@@ -4,14 +4,14 @@
 
 # Analyst Tools
 * Cli Analyst Tools
- ** [foremost](foremost)
- ** [hunt](hunt)
- ** [mergecap](mergecap)
- ** [netsed](netsed)
- ** [ngrep](ngrep)
- ** [tcpdump](tcpdump)
- ** [tcpreplay](tcpreplay)
- ** [tshark](tshark)
+  * [foremost](foremost)
+  * [hunt](hunt)
+  * [mergecap](mergecap)
+  * [netsed](netsed)
+  * [ngrep](ngrep)
+  * [tcpdump](tcpdump)
+  * [tcpreplay](tcpreplay)
+  * [tshark](tshark)
 * GUI Analyst Tools
  * [CapMe](CapMe)
  * [ELSA](ELSA)
