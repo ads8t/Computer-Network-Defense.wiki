@@ -15,10 +15,17 @@
 * GUI Analyst Tools
   * [CapMe](CapMe)
   * [ELSA](ELSA)
+  * [EnCase](EnCase)
+  * [FTK](FTK)
   * [NetworkMiner](NetworkMiner)
   * [Sguil](Sguil)
   * [Splunk](Splunk)
   * [Wireshark](Wireshark)
+  * [WinHex](WinHex)
+
+# Host Visibility
+ * [Powershell](Powershell)
+ * [HX](HX)
 
 # Network Visibility
  * [Snort](Snort)
