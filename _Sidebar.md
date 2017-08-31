@@ -24,6 +24,10 @@
   * [Wireshark](Wireshark)
   * [WinHex](WinHex)
 
+# Dynamic/Static File Analysis
+ * [File Scanning Framework](FSF)
+ * [Yara](Yara)
+
 # Host Visibility
  * [Powershell](Powershell)
  * [HX](HX)
@@ -31,11 +35,10 @@
 # Network Visibility
  * [Snort](Snort)
  * [Bro](Bro)
- * [Full Packet Capture](FullPacketCapture)
-
-# Static File Analysis
- * [File Scanning Framework](FSF)
- * [Yara](Yara)
+ * [Netsniff-NG](Netsniff-NG)
 
 # Administration
  * [apt cacher ng](AptCacherNG)
+ * [Firewall](Firewall)
+ * [NTP](NTP)
+ * [WDS](WDS)
