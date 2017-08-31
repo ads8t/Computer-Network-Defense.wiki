@@ -1,5 +1,6 @@
 # Getting Started
  * [Introduction](Introduction)
+ * [GitHub Basics]('GitHub Basics')
 
 # Network Visibility ##
  * [NIDS](NIDS)
