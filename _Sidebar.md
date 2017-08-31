@@ -18,6 +18,7 @@
   * [EnCase](EnCase)
   * [FTK](FTK)
   * [NetworkMiner](NetworkMiner)
+  * [PTRK](PTRK)
   * [Sguil](Sguil)
   * [Splunk](Splunk)
   * [Wireshark](Wireshark)
