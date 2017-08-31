@@ -1,8 +1,8 @@
 # Getting Started
- * Introduction
+ * [Introduction](Introduction)
 
 # Network Visibility ##
- * [NIDS](NIDS.md)
- * [Bro](Bro.md)
+ * [NIDS](NIDS)
+ * [Bro](Bro)
    * [Bro Configuration](BroConfiguration)
- * [Full Packet Capture](FullPacketCapture.md)
+ * [Full Packet Capture](FullPacketCapture)
