@@ -3,16 +3,16 @@
  * [GitHub Basics](GitHubBasics)
 
 # Analyst Tools
-* ## Cli Tools
- * [foremost](foremost)
- * [Hunt](Hunt)
- * [mergecap](mergecap)
- * [netsed](netsed)
- * [ngrep](ngrep)
- * [tcpdump](tcpdump)
- * [tcpreplay](tcpreplay)
- * [tshark](tshark)
-## GUI Analyst Tools
+* Cli Analyst Tools
+ ** [foremost](foremost)
+ ** [hunt](hunt)
+ ** [mergecap](mergecap)
+ ** [netsed](netsed)
+ ** [ngrep](ngrep)
+ ** [tcpdump](tcpdump)
+ ** [tcpreplay](tcpreplay)
+ ** [tshark](tshark)
+* GUI Analyst Tools
  * [CapMe](CapMe)
  * [ELSA](ELSA)
  * [NetworkMiner](NetworkMiner)
