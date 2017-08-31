@@ -13,12 +13,12 @@
   * [tcpreplay](tcpreplay)
   * [tshark](tshark)
 * GUI Analyst Tools
- * [CapMe](CapMe)
- * [ELSA](ELSA)
- * [NetworkMiner](NetworkMiner)
- * [Sguil](Sguil)
- * [Splunk](Splunk)
- * [Wireshark](Wireshark)
+  * [CapMe](CapMe)
+  * [ELSA](ELSA)
+  * [NetworkMiner](NetworkMiner)
+  * [Sguil](Sguil)
+  * [Splunk](Splunk)
+  * [Wireshark](Wireshark)
 
 # Network Visibility
  * [Snort](Snort)
