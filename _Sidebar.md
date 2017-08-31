@@ -1,9 +1,13 @@
 # Getting Started
  * [Introduction](Introduction)
- * [GitHub Basics]('GitHub Basics')
+ * [GitHub Basics](GitHubBasics)
 
-# Network Visibility ##
- * [NIDS](NIDS)
+# Network Visibility
+ * [Snort](Snort)
  * [Bro](Bro)
    * [Bro Configuration](BroConfiguration)
  * [Full Packet Capture](FullPacketCapture)
+
+# Static File Analysis
+ * [File Scanning Framework](FSF)
+ * [Yara](Yara)
