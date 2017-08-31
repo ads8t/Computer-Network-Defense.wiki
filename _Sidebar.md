@@ -3,7 +3,7 @@
  * [GitHub Basics](GitHubBasics)
 
 # Analyst Tools
-## Cli Tools
+* ## Cli Tools
  * [foremost](foremost)
  * [Hunt](Hunt)
  * [mergecap](mergecap)
